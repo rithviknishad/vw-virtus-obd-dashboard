@@ -12,9 +12,7 @@
 
 ### Your engine, at a glance
 
-A big live engine-speed readout, with one plain sentence underneath that says what the car is doing: *"Idling with coolant at 91 °C, 14.1 V on the electrical system and 62% fuel in the tank."* A status badge at the top shows how well the adapter is keeping up.
-
-<img src=".github/assets/hero.png" alt="The top of the dashboard: a large rpm figure, a one-line summary of the car's state, and a live engine-speed chart in a window frame" width="100%">
+A big live engine-speed readout, with one plain sentence underneath that says what the car is doing: *"Idling with coolant at 91 °C, 14.1 V on the electrical system and 62% fuel in the tank."* A status badge at the top shows how well the adapter is keeping up, and the engine-speed chart below it fills in as you drive (the clip at the top shows it in action).
 
 ### A health check you can read
 
